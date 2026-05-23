@@ -1,0 +1,42 @@
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# Publish output
+publish/
+wwwroot/dist/
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Coverage
+coverage/
+coverage*.json
+
+# OS files
+Thumbs.db
+.DS_Store
